@@ -2,7 +2,7 @@
 
 **Front-End Developer & AI Builder** · **Mentored 50+ Students @ IT Live Academy** · **National Scholar (Top 5%)** · **Class of 2027**
 
-Building clean responsive interfaces, leading winning teams in AI and national business debates, and scaling student tech & chess communities from Gulistan, Uzbekistan.
+I'm a high school student from Uzbekistan focused on front-end engineering and applied AI, eager to explore the human connection to technology.
 
 [![Portfolio](https://img.shields.io/badge/E--Portfolio-Live_Site-09090B?style=flat-square&logo=vercel&logoColor=white)](https://shamsiddin7.github.io/shamsiddinbakhodirov/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shamsiddin_Bakhodirov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamsiddin-bahodirov/)
@@ -13,20 +13,22 @@ Building clean responsive interfaces, leading winning teams in AI and national b
 
 ### Highlights
 - **Front-End Mentor & Web Developer** — [IT Live Academy](https://itliveacademy.uz/): taught HTML, CSS & Python full-time to 50+ students and contributed to the official academy platform.
-- **1st Place & Best Team Captain** — Ustoz AI Regional Competition (out of 5 competing teams, 30 participants).
+- **Remote Sales & CRM Representative** — SMARTER Outsourcing Contact Center (CIS Region, 6 months): high-volume sales outreach, CRM pipelines, and consistent monthly KPI execution.
 - **Selected National Scholar (Top 5%)** — President's Talented Children (Renessans Academic Camp, Top 1,500 of ~30,000 nationwide).
 - **AI Prompt Engineering Certified** — Five Million AI Leaders Initiative (UAE–Uzbekistan Bilateral Program).
 - **Co-Founder & Organizer** — National OpenBoard Chess Tournament 2 (90+ nationwide competitors, 8-round knockout Olympiad).
-- **Debate Champion** — 1st Place Financopedia National Business Debate & 1st Place + Best Debater at RBIS Constitution Day Debate.
+- **Competitive Swimmer (6 Years)** — Team Captain & multiple regional medalist, Gulistan Youth Sports Complex.
 
-### Featured Projects
+### Featured Work & Early Interest Prototypes (2023–2025)
+> *Note on my 38 public GitHub Pages repositories:* Most repos in this account are **early interest prototypes** built independently between 2023 and 2025 while learning how web interfaces work. They are kept as an open archive of the hands-on experiments that led to formal training, mentoring 50+ students, and production web work.
+
 | Project | Focus | Links |
 |---|---|---|
 | **E-Portfolio & Executive Dossier** | React · TypeScript · Tailwind · Framer Motion | [Live Site](https://shamsiddin7.github.io/shamsiddinbakhodirov/) · [Repo](https://github.com/Shamsiddin7/shamsiddinbakhodirov) |
 | **IT Live Academy** | Official Academy Web Platform & Mentorship | [itliveacademy.uz](https://itliveacademy.uz/) |
-| **Burger_Js** | Interactive ordering & calorie/price calculator in JS | [Live Demo](https://shamsiddin7.github.io/Burger_Js/) · [Repo](https://github.com/Shamsiddin7/Burger_Js) |
-| **Vue_Cinema** | Responsive cinema showcase UI in HTML5 & CSS3 | [Live Demo](https://shamsiddin7.github.io/Vue_Cinema/) · [Repo](https://github.com/Shamsiddin7/Vue_Cinema) |
-| **Parallax** | Multi-layer scroll depth experience in JS & CSS | [Live Demo](https://shamsiddin7.github.io/Parallax/) · [Repo](https://github.com/Shamsiddin7/Parallax) |
+| **Burger_Js** *(Early Prototype)* | Interactive ordering & calorie/price calculator in JS | [Live Demo](https://shamsiddin7.github.io/Burger_Js/) · [Repo](https://github.com/Shamsiddin7/Burger_Js) |
+| **Vue_Cinema** *(Early Prototype)* | Responsive cinema showcase UI in HTML5 & CSS3 | [Live Demo](https://shamsiddin7.github.io/Vue_Cinema/) · [Repo](https://github.com/Shamsiddin7/Vue_Cinema) |
+| **Parallax** *(Early Prototype)* | Multi-layer scroll depth experience in JS & CSS | [Live Demo](https://shamsiddin7.github.io/Parallax/) · [Repo](https://github.com/Shamsiddin7/Parallax) |
 
 ### Core Stack
 `HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React` · `Tailwind CSS` · `Python` · `C++` · `Prompt Engineering & AI` · `Git & GitHub`
