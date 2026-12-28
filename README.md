@@ -20,15 +20,15 @@ I'm a high school student from Uzbekistan focused on front-end engineering and a
 - **Competitive Swimmer (6 Years)** — Team Captain & multiple regional medalist, Gulistan Youth Sports Complex.
 
 ### Featured Work & Early Interest Prototypes (2023–2025)
-> *Note on my 38 public GitHub Pages repositories:* Most repos in this account are **early interest prototypes** built independently between 2023 and 2025 while learning how web interfaces work. They are kept as an open archive of the hands-on experiments that led to formal training, mentoring 50+ students, and production web work.
+> *Note on my public GitHub Pages repositories:* Most repos in this account are **early interest prototypes** built independently between 2023 and 2025 while learning how web interfaces work. They are kept as an open archive of the hands-on experiments that led to formal training, mentoring 50+ students, and production web work.
 
 | Project | Focus | Links |
 |---|---|---|
 | **E-Portfolio & Executive Dossier** | React · TypeScript · Tailwind · Framer Motion | [Live Site](https://shamsiddin7.github.io/shamsiddinbakhodirov/) · [Repo](https://github.com/Shamsiddin7/shamsiddinbakhodirov) |
 | **IT Live Academy** | Official Academy Web Platform & Mentorship | [itliveacademy.uz](https://itliveacademy.uz/) |
 | **Burger_Js** *(Early Prototype)* | Interactive ordering & calorie/price calculator in JS | [Live Demo](https://shamsiddin7.github.io/Burger_Js/) · [Repo](https://github.com/Shamsiddin7/Burger_Js) |
-| **Vue_Cinema** *(Early Prototype)* | Responsive cinema showcase UI in HTML5 & CSS3 | [Live Demo](https://shamsiddin7.github.io/Vue_Cinema/) · [Repo](https://github.com/Shamsiddin7/Vue_Cinema) |
-| **Parallax** *(Early Prototype)* | Multi-layer scroll depth experience in JS & CSS | [Live Demo](https://shamsiddin7.github.io/Parallax/) · [Repo](https://github.com/Shamsiddin7/Parallax) |
+| **clerksy** *(Early Prototype)* | Responsive HR & People Ops landing page in HTML, CSS & JS | [Live Demo](https://shamsiddin7.github.io/clerksy/) · [Repo](https://github.com/Shamsiddin7/clerksy) |
+| **MyTeam** *(Early Prototype)* | Multi-page responsive creative agency website in HTML, CSS & JS | [Live Demo](https://shamsiddin7.github.io/MyTeam/) · [Repo](https://github.com/Shamsiddin7/MyTeam) |
 
 ### Core Stack
 `HTML5` · `CSS3` · `JavaScript` · `TypeScript` · `React` · `Tailwind CSS` · `Python` · `C++` · `Prompt Engineering & AI` · `Git & GitHub`
