@@ -4,7 +4,7 @@
 
 I'm a high school student from Uzbekistan focused on front-end engineering and applied AI, eager to explore the human connection to technology.
 
-[![Portfolio](https://img.shields.io/badge/E--Portfolio-Live_Site-09090B?style=flat-square&logo=vercel&logoColor=white)](https://shamsiddin7.github.io/shamsiddinbakhodirov/)
+[![Portfolio](https://img.shields.io/badge/E--Portfolio-Live_Site-09090B?style=flat-square&logo=vercel&logoColor=white)](https://shamsiddin7.github.io/shamsiddinbakhodirov-E-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Shamsiddin_Bakhodirov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shamsiddin-bahodirov/)
 [![Telegram](https://img.shields.io/badge/Telegram-@soez7-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/soez7)
 [![Email](https://img.shields.io/badge/Email-Contact-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:shamsiddinbahodirov06@gmail.com)
@@ -24,7 +24,7 @@ I'm a high school student from Uzbekistan focused on front-end engineering and a
 
 | Project | Focus | Links |
 |---|---|---|
-| **E-Portfolio & Executive Dossier** | React · TypeScript · Tailwind · Framer Motion | [Live Site](https://shamsiddin7.github.io/shamsiddinbakhodirov/) · [Repo](https://github.com/Shamsiddin7/shamsiddinbakhodirov) |
+| **E-Portfolio & Executive Dossier** | React · TypeScript · Tailwind · Framer Motion | [Live Site](https://shamsiddin7.github.io/shamsiddinbakhodirov-E-Portfolio/) · [Repo](https://github.com/Shamsiddin7/shamsiddinbakhodirov-E-Portfolio) |
 | **IT Live Academy** | Official Academy Web Platform & Mentorship | [itliveacademy.uz](https://itliveacademy.uz/) |
 | **Burger_Js** *(Early Prototype)* | Interactive ordering & calorie/price calculator in JS | [Live Demo](https://shamsiddin7.github.io/Burger_Js/) · [Repo](https://github.com/Shamsiddin7/Burger_Js) |
 | **clerksy** *(Early Prototype)* | Responsive HR & People Ops landing page in HTML, CSS & JS | [Live Demo](https://shamsiddin7.github.io/clerksy/) · [Repo](https://github.com/Shamsiddin7/clerksy) |
