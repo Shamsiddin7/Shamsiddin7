@@ -13,7 +13,7 @@ I'm a high school student from Uzbekistan focused on front-end engineering and a
 
 ### Highlights
 - **Front-End Mentor & Web Developer** — [IT Live Academy](https://itliveacademy.uz/): taught HTML, CSS & Python full-time to 50+ students and contributed to the official academy platform.
-- **Remote Sales & CRM Representative** — SMARTER Outsourcing Contact Center (CIS Region, 6 months): high-volume sales outreach, CRM pipelines, and consistent monthly KPI execution.
+- **Remote Sales & CRM Representative** — [SMARTER Outsourcing Contact Center](https://smter.ru/) (CIS Region, 6 months): high-volume sales outreach, CRM pipelines, and consistent monthly KPI execution.
 - **Selected National Scholar (Top 5%)** — President's Talented Children (Renessans Academic Camp, Top 1,500 of ~30,000 nationwide).
 - **AI Prompt Engineering Certified** — Five Million AI Leaders Initiative (UAE–Uzbekistan Bilateral Program).
 - **Co-Founder & Organizer** — National OpenBoard Chess Tournament 2 (90+ nationwide competitors, 8-round knockout Olympiad).
